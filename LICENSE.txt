@@ -1,0 +1,22 @@
+«Ещё километр»
+© 2026 HollwEcho. Все права защищены.
+
+Можно: скачать игру, играть в неё, показывать её в видео и на стримах.
+Нельзя без письменного разрешения автора: продавать игру, выкладывать
+её копии или изменённые версии под своим именем, брать из неё код,
+графику, звуки и тексты для других проектов.
+
+Это не распространяется на чужие части игры, права на них остаются
+у их авторов:
+- 3D-модели автомобилей. Названия и эмблемы автомобилей принадлежат
+  их производителям. Игра с производителями не связана;
+- движок three.js, лицензия MIT, © three.js authors;
+- шрифты Golos Text и Dela Gothic One, лицензия SIL Open Font License 1.1.
+
+----------------------------------------------------------------------
+
+Eshche Kilometr. © 2026 HollwEcho. All rights reserved.
+You may download and play the game and show it in videos and streams.
+Selling, redistributing, modifying or reusing its code, art, sound or
+text requires written permission from the author. Third-party parts
+(car models, three.js, fonts) belong to their respective owners.
